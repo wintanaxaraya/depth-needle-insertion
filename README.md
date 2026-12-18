@@ -73,6 +73,8 @@ scikit-learn is pinned to 1.9.1 so that the saved demo models load correctly.
 ```bash
 streamlit run streamlit_app.py
 ```
+https://depth-needle-insertion-jqfsdohhjki44wqbfdre2x.streamlit.app/
+
 
 Describe a person (sex, BMI, age), pick an injection site and a noise level. The demo then simulates one insertion and compares the simple ultrasound rule, the trained random forests and the simulator's true answer. It uses the saved models in `demo_model/`, so you don't need to generate data first.
 
